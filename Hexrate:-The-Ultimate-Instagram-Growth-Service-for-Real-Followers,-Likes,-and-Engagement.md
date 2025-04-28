@@ -2,7 +2,7 @@ Looking for a reliable way to grow your Instagram audience organically without r
 
 🔥 Why Hexrate?
 
-Hexrate is more than just a platform to buy Instagram likes, comments, followers, and views. It's a full-service Instagram marketing solution designed to drive genuine engagement from real people who actually care about your content.
+Hexrate is more than just a platform to [buy instagram followers](https://hexrate.com), comments, likes, and views. It's a full-service Instagram marketing solution designed to drive genuine engagement from real people who actually care about your content.
 
 Key highlights:
 
